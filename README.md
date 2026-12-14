@@ -20,7 +20,7 @@ All free to use.
 
 Want to resell or bundle one of my apps, offer it to your clients, or need something built? Good deals are always welcome!
 
-Just email **hello@harudigi.com** and tell me what you have in mind 😊
+Just email **jens@harudigi.com** and tell me what you have in mind 😊
 
 ## Like what I make?
 
